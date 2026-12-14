@@ -28,6 +28,11 @@ See `config/default.yml` for a full list of metrics and how they map between Her
 
 ## Setup
 
+### Deploying the app
+
+This repository is configured for automatic deploys to Heroku on merging to main.
+See https://app.notion.com/p/fivegoodfriends/Connecting-GitHub-to-Heroku-for-automatic-deploys-f6d74735e6ca4655aa875442b158d1d7.
+
 ### Deploying the Drain
 
 To deploy the drain:
